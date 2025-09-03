@@ -135,6 +135,4 @@ SERVER_URL=http://localhost:8000
 CORS_ORIGIN=http://localhost:5173
 ```
 
----
 
-## License
